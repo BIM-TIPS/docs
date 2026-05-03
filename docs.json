@@ -1,122 +1,135 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
-  "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
-  },
+  "name": "TIPS",
   "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#111827",
+    "light": "#4B5563",
+    "dark": "#030712"
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Start Here",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Getting Started",
             "pages": [
               "index",
-              "quickstart",
-              "development"
-            ]
-          },
-          {
-            "group": "Customization",
-            "pages": [
-              "essentials/settings",
-              "essentials/navigation"
-            ]
-          },
-          {
-            "group": "Writing content",
-            "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "getting-started/welcome",
+              "getting-started/how-tips-works",
+              "getting-started/join-the-network"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "Workflow Library",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "Overview",
             "pages": [
-              "api-reference/introduction"
+              "workflows/overview"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Navisworks",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "workflows/navisworks/clash-detection",
+              "workflows/navisworks/model-coordination"
+            ]
+          },
+          {
+            "group": "Revit",
+            "pages": [
+              "workflows/revit/model-setup",
+              "workflows/revit/families"
+            ]
+          },
+          {
+            "group": "BIM Coordination",
+            "pages": [
+              "workflows/bim-coordination/coordination-meetings",
+              "workflows/bim-coordination/issue-tracking"
+            ]
+          },
+          {
+            "group": "Field Technology",
+            "pages": [
+              "workflows/field-technology/drones",
+              "workflows/field-technology/reality-capture"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Standards",
+        "groups": [
+          {
+            "group": "BIM / VDC Standards",
+            "pages": [
+              "standards/overview",
+              "standards/bim-execution-plan",
+              "standards/file-naming",
+              "standards/model-coordination-standards",
+              "standards/deliverable-standards"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Troubleshooting",
+        "groups": [
+          {
+            "group": "Issue Library",
+            "pages": [
+              "troubleshooting/overview",
+              "troubleshooting/navisworks-issues",
+              "troubleshooting/revit-issues",
+              "troubleshooting/coordination-issues",
+              "troubleshooting/software-errors"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Templates",
+        "groups": [
+          {
+            "group": "Templates & Checklists",
+            "pages": [
+              "templates/overview",
+              "templates/coordination-report",
+              "templates/meeting-agenda",
+              "templates/rfi-log",
+              "templates/model-review-checklist"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Resource Library",
+            "pages": [
+              "resources/overview",
+              "resources/software-tools",
+              "resources/glossary",
+              "resources/recommended-reading"
+            ]
+          },
+          {
+            "group": "Community",
+            "pages": [
+              "community/events",
+              "community/chapters",
+              "community/submit-a-workflow"
             ]
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    ]
   }
 }
